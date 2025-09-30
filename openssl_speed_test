@@ -1,0 +1,55 @@
+RSA $ openssl speed rsa---
+Doing 512 bits private rsa's for 10s: 396195 512 bits private RSA's in 4.09s
+Doing 512 bits public rsa's for 10s: 2578227 512 bits public RSA's in 4.98s
+Doing 1024 bits private rsa's for 10s: 62560 1024 bits private RSA's in 5.02s
+Doing 1024 bits public rsa's for 10s: 1037505 1024 bits public RSA's in 4.11s
+Doing 2048 bits private rsa's for 10s: 10387 2048 bits private RSA's in 4.97s
+Doing 2048 bits public rsa's for 10s: 331198 2048 bits public RSA's in 4.89s
+Doing 3072 bits private rsa's for 10s: 3214 3072 bits private RSA's in 5.09s
+Doing 3072 bits public rsa's for 10s: 161616 3072 bits public RSA's in 5.08s
+Doing 4096 bits private rsa's for 10s: 1387 4096 bits private RSA's in 4.73s
+Doing 4096 bits public rsa's for 10s: 77730 4096 bits public RSA's in 4.58s
+Doing 7680 bits private rsa's for 10s: 142 7680 bits private RSA's in 5.00s
+Doing 7680 bits public rsa's for 10s: 24276 7680 bits public RSA's in 4.30s
+Doing 15360 bits private rsa's for 10s: 26 15360 bits private RSA's in 4.22s
+Doing 15360 bits public rsa's for 10s: OpenSSL 1.1.1u  30 May 2023
+built on: Tue May 30 20:04:48 2023 UTC
+options:bn(64,64) rc4(16x,int) des(long) aes(partial) idea(int) blowfish(ptr) 
+compiler: /mingw64/bin/cc.exe -m64 -Wall -O3 -DL_ENDIAN -DOPENSSL_PIC -DOPENSSL_CPUID_OBJ -DOPENSSL_IA32_SSE2 -DOPENSSL_BN_ASM_MONT -DOPENSSL_BN_ASM_MONT5 -DOPENSSL_BN_ASM_GF2m -DSHA1_ASM -DSHA256_ASM -DSHA512_ASM -DKECCAK1600_ASM -DRC4_ASM -DMD5_ASM -DAESNI_ASM -DVPAES_ASM -DGHASH_ASM -DECP_NISTZ256_ASM -DX25519_ASM -DPOLY1305_ASM -DUNICODE -D_UNICODE -DWIN32_LEAN_AND_MEAN -D_MT -DZLIB -DZLIB_SHARED -DNDEBUG -D__MINGW_USE_VC2005_COMPAT -DOPENSSLBIN="\"/mingw64/bin\""
+                  sign    verify    sign/s verify/s
+rsa  512 bits 0.000010s 0.000002s  96780.5 517261.8
+rsa 1024 bits 0.000080s 0.000004s  12473.0 252472.7
+rsa 2048 bits 0.000478s 0.000015s   2090.5  67721.0
+rsa 3072 bits 0.001585s 0.000031s    631.0  31825.9
+rsa 4096 bits 0.003413s 0.000059s    293.0  16978.6
+rsa 7680 bits 0.035211s 0.000177s     28.4   5649.7
+rsa 15360 bits 0.162260s 0.000685s      6.2   1460.3
+6389 15360 bits public RSA's in 4.38s
+AES $ openssl speed aes ---
+Doing aes-128 cbc for 3s on 16 size blocks: 75307677 aes-128 cbc's in 1.28s
+Doing aes-128 cbc for 3s on 64 size blocks: 19172358 aes-128 cbc's in 1.19s
+Doing aes-128 cbc for 3s on 256 size blocks: 4342833 aes-128 cbc's in 1.03s
+Doing aes-128 cbc for 3s on 1024 size blocks: 784766 aes-128 cbc's in 1.33s
+Doing aes-128 cbc for 3s on 8192 size blocks: 101418 aes-128 cbc's in 1.41s
+Doing aes-128 cbc for 3s on 16384 size blocks: 51003 aes-128 cbc's in 1.34s
+Doing aes-192 cbc for 3s on 16 size blocks: 42596149 aes-192 cbc's in 1.61s
+Doing aes-192 cbc for 3s on 64 size blocks: 11459462 aes-192 cbc's in 1.42s
+Doing aes-192 cbc for 3s on 256 size blocks: 2785782 aes-192 cbc's in 1.58s
+Doing aes-192 cbc for 3s on 1024 size blocks: 689402 aes-192 cbc's in 1.41s
+Doing aes-192 cbc for 3s on 8192 size blocks: 87101 aes-192 cbc's in 1.41s
+Doing aes-192 cbc for 3s on 16384 size blocks: 44063 aes-192 cbc's in 1.36s
+Doing aes-256 cbc for 3s on 16 size blocks: 37580958 aes-256 cbc's in 1.41s
+Doing aes-256 cbc for 3s on 64 size blocks: 9551718 aes-256 cbc's in 1.53s
+Doing aes-256 cbc for 3s on 256 size blocks: 2534570 aes-256 cbc's in 1.38s
+Doing aes-256 cbc for 3s on 1024 size blocks: 617076 aes-256 cbc's in 1.47s
+Doing aes-256 cbc for 3s on 8192 size blocks: 74717 aes-256 cbc's in 1.25s
+Doing aes-256 cbc for 3s on 16384 size blocks: OpenSSL 1.1.1u  30 May 2023
+built on: Tue May 30 20:04:48 2023 UTC
+options:bn(64,64) rc4(16x,int) des(long) aes(partial) idea(int) blowfish(ptr) 
+compiler: /mingw64/bin/cc.exe -m64 -Wall -O3 -DL_ENDIAN -DOPENSSL_PIC -DOPENSSL_CPUID_OBJ -DOPENSSL_IA32_SSE2 -DOPENSSL_BN_ASM_MONT -DOPENSSL_BN_ASM_MONT5 -DOPENSSL_BN_ASM_GF2m -DSHA1_ASM -DSHA256_ASM -DSHA512_ASM -DKECCAK1600_ASM -DRC4_ASM -DMD5_ASM -DAESNI_ASM -DVPAES_ASM -DGHASH_ASM -DECP_NISTZ256_ASM -DX25519_ASM -DPOLY1305_ASM -DUNICODE -D_UNICODE -DWIN32_LEAN_AND_MEAN -D_MT -DZLIB -DZLIB_SHARED -DNDEBUG -D__MINGW_USE_VC2005_COMPAT -DOPENSSLBIN="\"/mingw64/bin\""
+The 'numbers' are in 1000s of bytes per second processed.
+type             16 bytes     64 bytes    256 bytes   1024 bytes   8192 bytes  16384 bytes
+aes-128 cbc     940427.58k  1033289.19k  1078075.39k   605063.82k   590802.67k   621866.53k
+aes-192 cbc     423480.16k   515801.72k   451903.49k   502007.22k   507400.10k   531073.61k
+aes-256 cbc     427587.79k   399222.83k   471890.85k   430220.14k   489665.33k   445414.34k
+38655 aes-256 cbc's in 1.42s

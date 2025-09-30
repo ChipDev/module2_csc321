@@ -1,0 +1,11 @@
+(I)
+python3 encrypt.py
+takes in input.bmp and creates the output ECB and CBC bmps
+
+(II)
+python3 task2.py
+does a XOR attack by editing the post-cipher text in order to have control over plaintext of the next block
+
+(III)
+openssh output for AES and verify
+https://docs.google.com/spreadsheets/d/1C9d_bGnkUV8EwuPUiLuqxEeaSySm5hLAJMw-O2BCfCc/edit?usp=sharing
